@@ -1,1 +1,1 @@
-# diabetePrediction
+# diabete Prediction
